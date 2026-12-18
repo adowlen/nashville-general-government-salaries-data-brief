@@ -1,0 +1,125 @@
+{
+ "checks": [
+  {
+   "check": "rows_total",
+   "got": 11622,
+   "want": 11622,
+   "pass": true
+  },
+  {
+   "check": "rows_usable",
+   "got": 11616,
+   "want": 11616,
+   "pass": true
+  },
+  {
+   "check": "total_base_payroll",
+   "got": 920737952.54,
+   "want": 920737952.54,
+   "pass": true
+  },
+  {
+   "check": "median_annual",
+   "got": 73827.57,
+   "want": 73827.57,
+   "pass": true
+  },
+  {
+   "check": "mean_annual",
+   "got": 79264.63,
+   "want": 79264.63,
+   "pass": true
+  },
+  {
+   "check": "p25_annual",
+   "got": 58130.0,
+   "want": 58130.0,
+   "pass": true
+  },
+  {
+   "check": "p75_annual",
+   "got": 94410.0,
+   "want": 94410.0,
+   "pass": true
+  },
+  {
+   "check": "min_annual",
+   "got": 33.76,
+   "want": 33.76,
+   "pass": true
+  },
+  {
+   "check": "max_annual",
+   "got": 345253.2,
+   "want": 345253.2,
+   "pass": true
+  },
+  {
+   "check": "rows_excluded",
+   "got": 6,
+   "want": 6,
+   "pass": true
+  },
+  {
+   "check": "top_department_by_payroll",
+   "got": "Police",
+   "want": "Police",
+   "pass": true
+  },
+  {
+   "check": "top_department_payroll",
+   "got": 205021244.25,
+   "want": 205021244.25,
+   "pass": true
+  },
+  {
+   "check": "top_department_median",
+   "got": 89540.18,
+   "want": 89540.18,
+   "pass": true
+  },
+  {
+   "check": "status_counter",
+   "got": {
+    "Part-time regular": 828,
+    "Full-time regular": 10350,
+    "Seasonal": 358,
+    "Elected": 65,
+    "Satellite": 8,
+    "Intern / Student": 6,
+    "Temporary": 1
+   },
+   "want": {
+    "Full-time regular": 10350,
+    "Part-time regular": 828,
+    "Seasonal": 358,
+    "Elected": 65,
+    "Satellite": 8,
+    "Intern / Student": 6,
+    "Temporary": 1
+   },
+   "pass": true
+  },
+  {
+   "check": "top_title_by_count",
+   "got": "Police Officer 2",
+   "want": "Police Officer 2",
+   "pass": true
+  },
+  {
+   "check": "top_title_count",
+   "got": 939,
+   "want": 939,
+   "pass": true
+  },
+  {
+   "check": "payroll_per_day_derived",
+   "got": 2522569.73,
+   "want": 2522569.73,
+   "pass": true
+  }
+ ],
+ "pass": true,
+ "passed": 17,
+ "total": 17
+}

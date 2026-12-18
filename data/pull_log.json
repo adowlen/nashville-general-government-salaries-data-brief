@@ -1,0 +1,20 @@
+{
+ "service": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/General_Government_Employees_Titles_and_Base_Annual_Salaries_view/FeatureServer/0",
+ "layer_name": "General_Government_Employees_Titles_and_Base_Annual_Salaries",
+ "server_count": 11622,
+ "pulled_rows": 11622,
+ "fields": [
+  "OBJECTID",
+  "Name",
+  "Title",
+  "Department",
+  "Employment_Status",
+  "Annual"
+ ],
+ "editingInfo": {
+  "lastEditDate": 1791392077803,
+  "schemaLastEditDate": 1791392077803,
+  "dataLastEditDate": 1791392077803
+ },
+ "pulled_at_unix": 1797600610
+}
